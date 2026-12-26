@@ -51,7 +51,7 @@ message that asks you to stop the other player.
 
 This repository follows the
 [community provider template](https://github.com/music-assistant/community-provider-template).
-With [uv](https://docs.astral.sh/uv/), on macOS or Linux:
+With [uv](https://docs.astral.sh/uv/) and ffmpeg, on macOS or Linux:
 
 ```sh
 uv sync
