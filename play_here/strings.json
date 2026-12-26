@@ -1,0 +1,16 @@
+{
+  "manifest": {
+    "name": "Play here",
+    "description": "Press play on one player and the music stops on the other. For music services that play on one player at a time, such as Spotify: instead of the message that the service is already playing elsewhere, the other player stops, and just pressing play moves its music over."
+  },
+  "config_entries": {
+    "move_music": {
+      "label": "Move the music when you just press play",
+      "description": "When you press play without choosing something, the music of the other player moves here and goes on where it was. It replaces the queue of this player. Turn this off to stop the other player and go on with the queue of this player instead."
+    },
+    "protected_players": {
+      "label": "Protected players",
+      "description": "Dashboards, automations and the buttons of other players can not take the music from these players. They get the message that the service is already playing, as without this plugin. Somebody who is signed in to Music Assistant in the app still can. Choose the phones that people take along."
+    }
+  }
+}

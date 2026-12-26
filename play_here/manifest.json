@@ -1,0 +1,11 @@
+{
+  "type": "plugin",
+  "domain": "play_here",
+  "stage": "beta",
+  "name": "Play here",
+  "description": "Press play on one player and the music stops on the other. For music services that play on one player at a time, such as Spotify: instead of the message that the service is already playing elsewhere, the other player stops, and just pressing play moves its music over.",
+  "codeowners": ["@runningoec"],
+  "requirements": [],
+  "documentation": "https://github.com/runningoec/ma-play-here#readme",
+  "multi_instance": false
+}

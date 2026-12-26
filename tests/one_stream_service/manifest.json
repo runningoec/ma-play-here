@@ -1,0 +1,9 @@
+{
+  "type": "music",
+  "domain": "one_stream_service",
+  "name": "One stream service",
+  "description": "A music service for the tests that allows one stream and plays in real time.",
+  "codeowners": ["@runningoec"],
+  "requirements": [],
+  "documentation": "https://github.com/runningoec/ma-play-here#readme"
+}
